@@ -1,0 +1,28 @@
+#EXTIM3U
+
+#EXTINF:-1, 3ABN LATINO
+https://3abn-live.akamaized.net/hls/live/2010547/Latino/master.m3u8
+#EXTINF:-1,3ABN KIDS
+https://3abn-live.akamaized.net/hls/live/2010550/Kids/master.m3u8
+#EXTINF:-1,MOVIE FE
+https://vcp.myplaytv.com/moviefe/moviefe/playlist.m3u8
+#EXTINF:-1,CANAL27
+https://live.appclicksgt.com:3346/live/canal27live.m3u8
+#EXTINF:-1,EBENEZER TV
+https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
+#EXTINF:-1,CANAL LUZ
+https://g2.vxral-slo.transport.edge-access.net:443/a11/ngrp:canal_luz01-100009_all/canal_luz01-100009_1080p.m3u8
+#EXTINF:-1,TU UNIVERSO TV
+https://5bf8041cb3fed.streamlock.net:443/TUUNIVERSOTV/TUUNIVERSOTV/chunklist_w639125348.m3u8
+#EXTINF:-1,ENLACE
+https://videos-fms.jwpsrv.com/63fddfc2_0x33f21838ad0f2e6a77b7447c70da4f66e449d534/content/conversions/UOzhT4Dc/videos/p7Mm6Cih-33274595.mp4.m3u8
+#EXTINF:-1,IHOP INTER
+https://storage.sardius.media:443/archives/-K6FGrVYzVr92SDZiDnc/events/site_68FBe1c2dE/playlist-gpr1080.m3u8
+#EXTINF:-1,CBN
+https://bcovlive-a.akamaihd.net:443/r21fb8503a4a74d098b798f16922b2a36/us-east-1/734546207001/../../us-east-1/us-east-1/734546207001/profile_0/chunklist.m3u8
+#EXTINF:-1,HCH
+https://stream-04.nyc.dailymotion.com/sec(JtO5HO8PrOFTKKYNhfGSptlShXitKYu7qCBxDEd8KaBnyq3mAZH8-Y83eo82DiXm)/dm/3/x81za5c/s/live-3.m3u8#cell=lnyc
+#EXTINF:-1,VTV
+https://dw6a9whylepvl.cloudfront.net:443/hls/vtv_360.m3u8
+#EXTINF:-1,CANAL 6
+https://lon-prod-catalyst-2.lp-playback.studio:443/hls/video+cf8aw29jiq0njour/1_0/index.m3u8?tkn=247972406
